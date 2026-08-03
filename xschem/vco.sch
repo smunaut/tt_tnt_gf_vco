@@ -111,7 +111,7 @@ C {devices/lab_wire.sym} 460 60 0 1 {name=p13 sig_type=std_logic lab=s3_p
 }
 C {devices/lab_wire.sym} 460 100 0 1 {name=p14 sig_type=std_logic lab=s3_n
 }
-C {gf180mcuD_pr/pfet3_03v3.sym} -190 -450 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet3_03v3.sym} -190 -450 0 0 {name=M1
 L=0.5u
 W=6.0u
 body=VDD
@@ -129,7 +129,7 @@ spiceprefix=X
 C {vdd_loc.sym} -170 -500 0 1 {name=l17 lab=VDD}
 C {gnd_loc.sym} -170 -200 0 0 {name=l18 lab=GND}
 C {devices/lab_wire.sym} -70 -400 0 1 {name=p15 sig_type=std_logic lab=bias}
-C {gf180mcuD_pr/nfet3_03v3.sym} -190 -250 0 0 {name=M3
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -190 -250 0 0 {name=M3
 L=0.5u
 W=2u
 body=GND
@@ -144,7 +144,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_03v3.sym} -190 -350 0 0 {name=M2
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -190 -350 0 0 {name=M2
 L=0.28u
 W=2u
 body=GND

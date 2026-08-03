@@ -40,7 +40,7 @@ N -20 -70 110 0 {lab=out_p}
 N -80 -70 -20 -70 {lab=out_p}
 N -120 -0 20 -70 {lab=out_n}
 N 20 -70 80 -70 {lab=out_n}
-C {gf180mcuD_pr/nfet3_03v3.sym} -240 70 0 0 {name=M1
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -240 70 0 0 {name=M1
 L=0.4u
 W=1u
 body=GND
@@ -55,7 +55,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_03v3.sym} -100 70 0 0 {name=M2
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -100 70 0 0 {name=M2
 L=0.4u
 W=1u
 body=GND
@@ -72,7 +72,7 @@ spiceprefix=X
 }
 C {gnd_loc.sym} -220 120 0 0 {name=l6 lab=GND}
 C {vdd_loc.sym} -80 120 2 0 {name=l7 lab=VDD}
-C {gf180mcuD_pr/nfet3_03v3.sym} 240 70 0 1 {name=M3
+C {gf180mcu_fd_pr/nfet3_03v3.sym} 240 70 0 1 {name=M3
 L=0.4u
 W=1u
 body=GND
@@ -87,7 +87,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/nfet3_03v3.sym} 100 70 0 1 {name=M4
+C {gf180mcu_fd_pr/nfet3_03v3.sym} 100 70 0 1 {name=M4
 L=0.4u
 W=1u
 body=GND
@@ -104,7 +104,7 @@ spiceprefix=X
 }
 C {gnd_loc.sym} 220 120 0 1 {name=l9 lab=GND}
 C {vdd_loc.sym} 80 120 2 1 {name=l10 lab=VDD}
-C {gf180mcuD_pr/pfet3_03v3.sym} 200 -70 0 0 {name=M6
+C {gf180mcu_fd_pr/pfet3_03v3.sym} 200 -70 0 0 {name=M6
 L=0.4u
 W=3.0u
 body=VDD
@@ -119,7 +119,7 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_03v3.sym} -200 -70 0 1 {name=M5
+C {gf180mcu_fd_pr/pfet3_03v3.sym} -200 -70 0 1 {name=M5
 L=0.4u
 W=3.0u
 body=VDD
@@ -134,7 +134,7 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_03v3.sym} -20 -210 0 0 {name=M7
+C {gf180mcu_fd_pr/pfet3_03v3.sym} -20 -210 0 0 {name=M7
 L=0.5u
 W=6.0u
 body=VDD

@@ -39,7 +39,7 @@ N 340 -160 340 -120 {lab=out_n}
 N 280 -190 280 -90 {lab=int_p}
 N -280 -190 -280 -90 {lab=int_n}
 N -340 -160 -340 -120 {lab=out_p}
-C {gf180mcuD_pr/nfet3_03v3.sym} 80 -90 0 0 {name=M4
+C {gf180mcu_fd_pr/nfet3_03v3.sym} 80 -90 0 0 {name=M4
 L=0.28u
 W=1u
 body=GND
@@ -55,7 +55,7 @@ model=nfet_03v3
 spiceprefix=X
 }
 C {gnd_loc.sym} 100 -40 0 0 {name=l31 lab=GND}
-C {gf180mcuD_pr/nfet3_03v3.sym} -80 -90 0 1 {name=M3
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -80 -90 0 1 {name=M3
 L=0.28u
 W=1u
 body=GND
@@ -71,7 +71,7 @@ model=nfet_03v3
 spiceprefix=X
 }
 C {gnd_loc.sym} -100 -40 0 0 {name=l32 lab=GND}
-C {gf180mcuD_pr/pfet3_03v3.sym} 120 -190 0 1 {name=M2
+C {gf180mcu_fd_pr/pfet3_03v3.sym} 120 -190 0 1 {name=M2
 L=0.28u
 W=2.0u
 body=VDD
@@ -86,7 +86,7 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_03v3.sym} -120 -190 0 0 {name=M1
+C {gf180mcu_fd_pr/pfet3_03v3.sym} -120 -190 0 0 {name=M1
 L=0.28u
 W=2.0u
 body=VDD
@@ -109,7 +109,7 @@ C {devices/lab_wire.sym} -100 -140 0 0 {name=p30 sig_type=std_logic lab=int_n
 }
 C {gnd_loc.sym} 340 -40 0 0 {name=l25 lab=GND}
 C {vdd_loc.sym} 340 -240 0 1 {name=l36 lab=VDD}
-C {gf180mcuD_pr/pfet3_03v3.sym} -320 -190 0 1 {name=M5
+C {gf180mcu_fd_pr/pfet3_03v3.sym} -320 -190 0 1 {name=M5
 L=0.28u
 W=8.0u
 body=VDD
@@ -126,7 +126,7 @@ spiceprefix=X
 }
 C {gnd_loc.sym} -340 -40 0 1 {name=l37 lab=GND}
 C {vdd_loc.sym} -340 -240 0 0 {name=l38 lab=VDD}
-C {gf180mcuD_pr/nfet3_03v3.sym} -320 -90 0 1 {name=M6
+C {gf180mcu_fd_pr/nfet3_03v3.sym} -320 -90 0 1 {name=M6
 L=0.28u
 W=4.0u
 body=GND
@@ -151,7 +151,7 @@ C {devices/title.sym} -580 70 0 0 {name=l1 author="Sylvain Munaut"}
 C {devices/ipin.sym} 180 -190 0 1 {name=p4 lab=in_n sim_pinnumber=4}
 C {devices/opin.sym} -420 -140 2 0 {name=p5 lab=out_p sim_pinnumber=5}
 C {devices/opin.sym} 420 -140 2 1 {name=p6 lab=out_n sim_pinnumber=6}
-C {gf180mcuD_pr/nfet3_03v3.sym} 320 -90 0 0 {name=M8
+C {gf180mcu_fd_pr/nfet3_03v3.sym} 320 -90 0 0 {name=M8
 L=0.28u
 W=4.0u
 body=GND
@@ -166,7 +166,7 @@ sa=0 sb=0 sd=0
 model=nfet_03v3
 spiceprefix=X
 }
-C {gf180mcuD_pr/pfet3_03v3.sym} 320 -190 0 0 {name=M7
+C {gf180mcu_fd_pr/pfet3_03v3.sym} 320 -190 0 0 {name=M7
 L=0.28u
 W=8.0u
 body=VDD
